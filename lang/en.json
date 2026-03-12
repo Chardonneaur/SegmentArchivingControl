@@ -1,0 +1,8 @@
+{
+    "SegmentArchivingControl": {
+        "ArchivingPaused": "Archiving paused",
+        "PauseArchiving": "Pause background archiving for this segment",
+        "ResumeArchiving": "Resume background archiving for this segment",
+        "SegmentNotFound": "Segment not found."
+    }
+}

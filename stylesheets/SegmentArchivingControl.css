@@ -1,0 +1,45 @@
+/*!
+ * Matomo - free/libre analytics platform
+ * @license GPL-3.0-or-later
+ */
+
+/* Badge shown next to the segment name when archiving is paused */
+.segmentArchivingPausedBadge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 5px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #e36c00;
+    border-radius: 3px;
+    vertical-align: middle;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* Pause/resume icon button in the segment list */
+button.pauseArchivingBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 3px 4px;
+    margin-left: 2px;
+    opacity: 0.55;
+    vertical-align: middle;
+    line-height: 1;
+}
+
+button.pauseArchivingBtn:hover {
+    opacity: 1;
+}
+
+button.pauseArchivingBtn .icon {
+    font-size: 14px;
+}
+
+/* Dim the segment row slightly when archiving is paused */
+li[data-idsegment].archivingPaused .segname {
+    opacity: 0.7;
+}

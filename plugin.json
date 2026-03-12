@@ -1,0 +1,18 @@
+{
+    "name": "SegmentArchivingControl",
+    "description": "Allows pausing archiving for individual segments while retaining access to historical data. Addresses matomo-org/matomo#23288.",
+    "version": "0.1.4",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Ronan Chardonneau",
+            "email": "contact@ronan-chardonneau.fr",
+            "homepage": "https://ronan-chardonneau.fr"
+        }
+    ],
+    "homepage": "https://ronan-chardonneau.fr",
+    "license": "GPL-3.0-or-later"
+}
